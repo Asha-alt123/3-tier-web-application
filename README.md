@@ -46,19 +46,6 @@ Key Features
 - User form data storage.
 - Security Group-based access control.
 
-Screenshots
-
-Screenshots included:
-
-- VPC Overview
-- Subnet Configuration
-- Route Tables
-- Security Groups
-- EC2 Instance
-- RDS Database
-- Web Application Form
-- MySQL Database Records
-
 Skills Demonstrated
 
 AWS Networking | VPC | EC2 | RDS | MySQL | Linux | Security Groups | Cloud Architecture
